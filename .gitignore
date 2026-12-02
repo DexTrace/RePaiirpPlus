@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+*/build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs/temp
+*.log
+/tmp/
+
+# NDK/CMake
+.externalNativeBuild/
+.cxx/
+
+# Keystore local
+*.jks
+*.keystore
+
+# Output dirs
+dist/jar/*.bak
+out/

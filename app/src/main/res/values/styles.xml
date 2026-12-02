@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.BlackBox" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#F792B5</item>
+        <item name="colorPrimaryDark">#E06F97</item>
+        <item name="colorAccent">#F792B5</item>
+    </style>
+    <style name="LauncherTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+    <style name="BTheme" parent="@android:style/Theme.Light.NoTitleBar" />
+</resources>
